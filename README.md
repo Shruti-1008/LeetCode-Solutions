@@ -77,6 +77,7 @@ my leetcode problems
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
+| [0202-happy-number](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0904-fruit-into-baskets](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1096-brace-expansion-ii](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -107,6 +108,7 @@ my leetcode problems
 | [0066-plus-one](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0089-gray-code) |
+| [0202-happy-number](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
@@ -320,6 +322,7 @@ my leetcode problems
 | [0015-3sum](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0202-happy-number](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Quicksort
@@ -512,4 +515,8 @@ my leetcode problems
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Shruti-1008/LeetCode-Solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
